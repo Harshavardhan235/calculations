@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harsha Calculations</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+    .tab { padding: 10px; cursor: pointer; border: 1px solid #ccc; border-radius: 4px; }
+    .tab.active { background: #007BFF; color: white; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 5px; text-align: center; }
+    th { background: #f0f0f0; }
+    button { padding: 10px 20px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Harsha Calculations</h1>
+
+  <div class="tabs">
+    <div class="tab active" data-target="formTab">Data Entry</div>
+    <div class="tab" data-target="chartTab">Chart</div>
+  </div>
+
+  <div id="formTab" class="tab-content active">
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Month</th>
+          <th>Income</th>
+          <th>Expenses</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button id="saveBtn">Save Data</button>
+  </div>
+
+  <div id="chartTab" class="tab-content">
+    <canvas id="barChart" height="100"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
